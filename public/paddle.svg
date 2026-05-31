@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Paddle head -->
+  <rect x="8" y="4" width="48" height="42" rx="24" fill="#1b4332"/>
+  <!-- Paddle grip -->
+  <rect x="26" y="44" width="12" height="16" rx="4" fill="#f4a261"/>
+  <!-- Ball -->
+  <circle cx="32" cy="23" r="8" fill="#f8faf8" opacity="0.9"/>
+  <!-- Ball holes -->
+  <circle cx="29" cy="20" r="1.5" fill="#1b4332"/>
+  <circle cx="35" cy="20" r="1.5" fill="#1b4332"/>
+  <circle cx="29" cy="26" r="1.5" fill="#1b4332"/>
+  <circle cx="35" cy="26" r="1.5" fill="#1b4332"/>
+  <circle cx="32" cy="23" r="1.5" fill="#1b4332"/>
+</svg>

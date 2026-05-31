@@ -1,0 +1,77 @@
+{
+  "app": { "name": "Pikol Pipol", "tagline": "Ang all-in-one na pickleball app" },
+  "nav": {
+    "home": "Home", "score": "Score", "schedule": "Schedule",
+    "tournaments": "Tournaments", "courts": "Courts", "feed": "Feed",
+    "stats": "Stats", "matchmaking": "Matchmaking", "openPlay": "Open Play",
+    "search": "Search", "notifications": "Alerts", "settings": "Settings",
+    "live": "Live"
+  },
+  "auth": {
+    "signIn": "Mag-sign In", "signOut": "Mag-sign Out",
+    "createAccount": "Gumawa ng Account",
+    "forgotPassword": "Nakalimutan ang Password?",
+    "email": "Email", "password": "Password",
+    "confirmPassword": "Kumpirmahin ang Password", "fullName": "Buong Pangalan",
+    "continueGoogle": "Ituloy gamit ang Google",
+    "noAccount": "Wala pang account?", "createFree": "Gumawa ng libre",
+    "alreadyAccount": "May account na?", "signInLink": "Mag-sign in"
+  },
+  "home": {
+    "greeting": "Hoy, {{name}} 👋",
+    "upcomingMatches": "Mga Darating na Laro",
+    "viewAll": "Tingnan lahat",
+    "activeTournament": "Aktibong Tournament",
+    "community": "Komunidad",
+    "seeFeed": "Tingnan ang feed",
+    "quickActions": "Mabilis na Aksyon",
+    "startMatch": "Magsimula ng Laro",
+    "liveScoring": "Live na puntos",
+    "findCourts": "Hanapin ang Courts",
+    "nearbyVenues": "Mga lugar sa malapit",
+    "bookMatch": "Mag-book ng laro",
+    "socialFeed": "Social feed",
+    "liveNow": "Live Ngayon",
+    "seeAll": "Tingnan lahat →"
+  },
+  "score": {
+    "liveScore": "Live na Score", "matchSetup": "Setup ng Laro",
+    "serving": "Naghahain", "server": "Server",
+    "startMatch": "Simulan ang Laro", "playTo": "Laro Hanggang",
+    "undo": "I-undo", "reset": "I-reset", "wins": "nanalo!",
+    "pointHistory": "Kasaysayan ng Puntos",
+    "saveRatings": "I-save at I-update ang Ratings",
+    "playAgain": "Maglaro Ulit", "ratingChanges": "Mga Pagbabago sa Rating",
+    "announcement": "Anunsyo ng Score",
+    "servingFormat": "naghahain – tumatanggap – server #"
+  },
+  "courts": {
+    "findCourts": "Hanapin ang mga Court", "venues": "mga lugar",
+    "openPlay": "Bukas na Laro", "free": "Libre",
+    "indoor": "Sa Loob", "outdoor": "Sa Labas", "all": "Lahat"
+  },
+  "feed": {
+    "community": "Komunidad",
+    "sharePlaceholder": "I-share ang isang bagay sa komunidad…",
+    "post": "I-post", "cancel": "Kanselahin"
+  },
+  "profile": {
+    "ratingHistory": "Kasaysayan ng Rating",
+    "leaderboard": "Leaderboard",
+    "matchHistory": "Kasaysayan ng Laro",
+    "loadMore": "Mag-load pa ng mga laro",
+    "loading": "Naglo-load…",
+    "noMatches": "Wala pang laro",
+    "nextProjection": "Susunod na laro",
+    "ifYouWin": "Kung manalo ka",
+    "ifYouLose": "Kung matalo ka"
+  },
+  "common": {
+    "save": "I-save", "cancel": "Kanselahin", "confirm": "Kumpirmahin",
+    "loading": "Naglo-load…", "error": "May nangyaring mali",
+    "retry": "Subukan ulit", "goHome": "Umuwi",
+    "offline": "Offline ka — nagpapakita ng naka-cache na data",
+    "addHome": "Idagdag sa Home Screen", "back": "Bumalik",
+    "share": "I-share"
+  }
+}

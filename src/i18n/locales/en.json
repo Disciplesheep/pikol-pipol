@@ -1,0 +1,75 @@
+{
+  "app": { "name": "Pikol Pipol", "tagline": "The all-in-one pickleball app" },
+  "nav": {
+    "home": "Home", "score": "Score", "schedule": "Schedule",
+    "tournaments": "Tourneys", "courts": "Courts", "feed": "Feed",
+    "stats": "Stats", "matchmaking": "Matchmaking", "openPlay": "Open Play",
+    "search": "Search", "notifications": "Alerts", "settings": "Settings",
+    "live": "Live"
+  },
+  "auth": {
+    "signIn": "Sign In", "signOut": "Sign Out",
+    "createAccount": "Create Account", "forgotPassword": "Forgot Password?",
+    "email": "Email", "password": "Password",
+    "confirmPassword": "Confirm Password", "fullName": "Full Name",
+    "continueGoogle": "Continue with Google",
+    "noAccount": "No account?", "createFree": "Create one free",
+    "alreadyAccount": "Already have an account?", "signInLink": "Sign in"
+  },
+  "home": {
+    "greeting": "Hey, {{name}} 👋",
+    "upcomingMatches": "Upcoming Matches",
+    "viewAll": "View all",
+    "activeTournament": "Active Tournament",
+    "community": "Community",
+    "seeFeed": "See feed",
+    "quickActions": "Quick Actions",
+    "startMatch": "Start Match",
+    "liveScoring": "Live scoring",
+    "findCourts": "Find Courts",
+    "nearbyVenues": "Nearby venues",
+    "bookMatch": "Book a match",
+    "socialFeed": "Social feed",
+    "liveNow": "Live Now",
+    "seeAll": "See all →"
+  },
+  "score": {
+    "liveScore": "Live Score", "matchSetup": "Match Setup",
+    "serving": "Serving", "server": "Server",
+    "startMatch": "Start Match", "playTo": "Play To",
+    "undo": "Undo", "reset": "Reset", "wins": "wins!",
+    "pointHistory": "Point History", "saveRatings": "Save & Update Ratings",
+    "playAgain": "Play Again", "ratingChanges": "Rating Changes",
+    "announcement": "Score Announcement",
+    "servingFormat": "serving – receiving – server #"
+  },
+  "courts": {
+    "findCourts": "Find Courts", "venues": "venues",
+    "openPlay": "Open Play", "free": "Free",
+    "indoor": "Indoor", "outdoor": "Outdoor", "all": "All"
+  },
+  "feed": {
+    "community": "Community",
+    "sharePlaceholder": "Share something with the community…",
+    "post": "Post", "cancel": "Cancel"
+  },
+  "profile": {
+    "ratingHistory": "Rating History",
+    "leaderboard": "Leaderboard",
+    "matchHistory": "Match History",
+    "loadMore": "Load more matches",
+    "loading": "Loading…",
+    "noMatches": "No matches yet",
+    "nextProjection": "Next match projection",
+    "ifYouWin": "If you win",
+    "ifYouLose": "If you lose"
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "confirm": "Confirm",
+    "loading": "Loading…", "error": "Something went wrong",
+    "retry": "Try again", "goHome": "Go home",
+    "offline": "You're offline — showing cached data",
+    "addHome": "Add to Home Screen", "back": "Back",
+    "share": "Share"
+  }
+}

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+
+  body {
+    @apply bg-surface-bg text-navy-dark antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+
+  /* Leaflet z-index overrides */
+  .leaflet-pane, .leaflet-top, .leaflet-bottom { z-index: 0 !important; }
+  .leaflet-control { z-index: 1 !important; }
+}
+
+@layer utilities {
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .font-body    { font-family: 'DM Sans', system-ui, sans-serif; }
+  .font-mono    { font-family: 'JetBrains Mono', monospace; }
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+  /* Neon glow helpers for lime accents */
+  .glow-lime  { box-shadow: 0 0 16px 2px rgba(167, 255, 112, 0.35); }
+  .glow-violet { box-shadow: 0 0 16px 2px rgba(94, 23, 235, 0.35); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── Dark mode ────────────────────────────────────────────── */
+.dark body {
+  background-color: #0f1220;
+  color: #f0f0f0;
+}
+.dark .bg-surface-bg   { background-color: #0f1220; }
+.dark .bg-surface-card { background-color: #1a1f35; }
+.dark .bg-surface-muted { background-color: #1a1f35; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-\[shimmer_1\.4s_ease-in-out_infinite\],
+  .animate-pulse,
+  .animate-spin,
+  .animate-ping {
+    animation: none !important;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
